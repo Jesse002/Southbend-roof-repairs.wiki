@@ -1,0 +1,9 @@
+
+The rooftop is one part of your home that safeguards you and your family as well as the interior structure from the elements and intruders. At the same time, there’s no gainsaying the fact that the top part of your home undergoes the maximum wear and tear over the years, compared to the rest of the abode. So, it is extremely essential that you undertake periodic repairs and servicing of the rooftop to make sure that it keeps on furnishing steady protection throughout your lifetime. 
+
+Though you can take care of small or minor roof repairs on a DIY basis, there could arise an occasion more times than number where you’ll have to seek professional help. For instance, you may need to get in touch with Advanced Roofing Service when it comes to plugging gaps and holes in the attic or laying a new layer of shingles on the top. In fact, there are numerous large-scale roof servicing or repairing projects for which you’ll have to rely on a professional roofing company.
+
+[Advanced Roofing](http://www.southbendroofrepairs.com/) outfit has been wholeheartedly engaged in providing a gamut of roofing services to homeowners, proprietors and commercial property owners based in Indiana. We usually employ locals as roof workers and contractors simply because they’ve a better idea about the sort of services required by homeowners and proprietors in their specific areas. We have satellite offices in many US states and hence can be easily accessed by landowners and property holders in case of an emergency.
+
+We are experts in furnishing an array of roofing services including residential roofing, commercial roofing, roof repairs, roof replacement, inspection, wind damage, storm damage, fire damage, flat roofing, and shingle roofing. We have procured the necessary licenses and certifications from respective authorities for carrying out these services.  
+
